@@ -1,0 +1,367 @@
+@font-face {
+    font-family: heading;
+    src: url(font/CrimsonText-SemiBold.ttf);
+}
+
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+    /* background-image:url(https://www.sagatraining.ca/wp-content/uploads/2018/10/background-images-for-login-form-8.jpg) */
+    background-image: url(https://thumbs.dreamstime.com/b/mystical-night-landscape-dark-blue-forest-distant-mountain-river-mobile-phone-wallpaper-338215149.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+
+.form {
+    height: 300px;
+    width: 300px;
+    margin: auto;
+    padding-top: 4%;
+    text-align: left;
+}
+
+.title {
+    display: block;
+    line-height: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    color: aliceblue;
+    font-size: 20px;
+    font-style: oblique;
+    text-decoration: underline;
+    padding-top: 30px;
+    cursor: pointer;
+}
+
+
+.feildset {
+    /* background-color: rgba(43, 99, 182, 0.269); */
+    padding-left: 40px;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    border: transparent;
+    background: linear-gradient(90deg, rgba(33, 88, 240, 0.719) 0%, rgba(18, 91, 247, 0.432) 35%, #0f284e60 100%);
+
+
+}
+
+.feildset:hover {
+    border: 1px groove white;
+    box-shadow: rgba(230, 222, 222, 0.25) 0px 14px 28px, rgba(160, 200, 237, 0.22) 0px 10px 10px;
+
+}
+
+.text {
+    margin: auto;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.heading {
+    font-size: 46px;
+    /* text-align: center; */
+    /* margin: auto; */
+    font-weight: bolder;
+    color: aliceblue;
+    margin-left: 40%;
+    cursor: pointer;
+
+}
+
+.btn {
+    height: 50px;
+    width: 300px;
+    border-radius: 40px;
+    margin: 30px 10px;
+    font-size: 23px;
+    font-family: heading;
+    font-weight: 800;
+    border: none;
+    background: aliceblue;
+    color: rgb(4, 66, 121);
+    cursor: pointer;
+    
+}
+
+.btn:hover {
+    background: radial-gradient(circle, rgb(99, 154, 209) 0%, rgb(63, 164, 204) 100%);
+    transform: scale(1.1);
+    transition: 1s;
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    font-weight: bold;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(242, 235, 235, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(251, 248, 248, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(242, 238, 238, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+
+}
+
+.feild {
+    height: 30px;
+    width: 290px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid rgb(233, 241, 245);
+    outline: none;
+    transition: all 0.3s ease;
+    
+}
+#email{
+    background-image: url(images/email.png);
+    background-size: 40px;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+#password{
+    background-image: url(images/hide.png);
+    background-size: 30px;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.feild:focus {
+    background:none;
+    outline: none;
+    color: white;
+}
+
+.feild:active {
+    border: none;
+}
+
+.feild:hover {
+    transform: scale(1.1);
+    transition: 3s;
+}
+.box{
+    color: aliceblue;
+}
+.forget{
+    text-decoration: none;
+    color: aliceblue;
+    margin-left: 10px;
+}
+.forget:hover{
+    text-decoration: underline;
+
+}
+.sign{
+    color: aliceblue;
+    padding-left: 30px;
+    cursor: progress;
+}
+#name{
+    background-image: url(images/user.png);
+    background-size: 30px;
+    background-position: right;
+    background-repeat: no-repeat;
+
+}
+.regester{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 19px;
+}
+.regester:hover{
+    text-decoration: underline;
+}
+/* signin form css */
+#next-form{
+    margin-top: -30px;
+}
+#new-feild{
+padding-top: -20px;
+}
+#second{
+    line-height: 10px;
+    margin-top: -10px;
+}
+#Sign{
+    margin-bottom: -10px;
+}
+#account{
+    margin-left: 45px;
+}
+@font-face {
+    font-family: heading;
+    src: url(font/CrimsonText-SemiBold.ttf);
+}
+
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+   
+    background-image: url(https://thumbs.dreamstime.com/b/mystical-night-landscape-dark-blue-forest-distant-mountain-river-mobile-phone-wallpaper-338215149.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+
+.form {
+    height: 300px;
+    width: 300px;
+    margin: auto;
+    padding-top: 4%;
+    text-align: left;
+}
+
+.title {
+    display: block;
+    line-height: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    color: aliceblue;
+    font-size: 20px;
+    font-style: oblique;
+    text-decoration: underline;
+    padding-top: 30px;
+    cursor: pointer;
+}
+
+
+.feildset {
+    
+    padding-left: 40px;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    border: transparent;
+    background: linear-gradient(90deg, rgba(8, 46, 149, 0.352) 0%, rgba(6, 120, 202, 0.432) 35%, rgba(15, 42, 82, 0.376) 100%);
+
+
+}
+
+.feildset:hover {
+    border: 1px groove white;
+    box-shadow: rgba(230, 222, 222, 0.25) 0px 14px 28px, rgba(160, 200, 237, 0.22) 0px 10px 10px;
+
+}
+
+.text {
+    margin: auto;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.legend {
+    font-size: 36px;
+    font-weight: bold;
+    color: aliceblue;
+    margin-left: 30%;
+    cursor: pointer;
+
+}
+.type {
+    height: 40px;
+    width: 300px;
+    border-radius: 40px;
+    margin: 30px 10px;
+    font-size: 23px;
+    font-family: heading;
+    font-weight: 800;
+    border: none;
+    background: aliceblue;
+    color: rgb(3, 46, 83);
+    cursor: pointer;
+    
+}
+
+.type:hover {
+    background: radial-gradient(circle, rgb(99, 154, 209) 0%, rgb(63, 164, 204) 100%);
+    transform: scale(1.1);
+    transition: 1s;
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    font-weight: bold;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(242, 235, 235, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(251, 248, 248, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(242, 238, 238, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+
+}
+
+.feild {
+    height: 30px;
+    width: 290px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid rgb(233, 241, 245);
+    outline: none;
+    transition: all 0.3s ease;
+    
+}
+#email{
+    background-image: url(images/email.png);
+    background-size: 30px;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+#password{
+    background-image: url(images/hide.png);
+    background-size: 30px;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.feild:focus {
+    background:none;
+    /* border: 1px solid #d0c4dd; */
+    outline: none;
+    color: white;
+}
+
+.feild:active {
+    border: none;
+}
+
+.feild:hover {
+    transform: scale(1.1);
+    transition: 3s;
+}
+.check{
+    color: aliceblue;
+}
+.forget{
+    text-decoration: none;
+    color: aliceblue;
+    margin-left: 10px;
+}
+.forget:hover{
+    text-decoration: underline;
+
+}
+.creat{
+    color: aliceblue;
+    padding-left: 30px;
+    cursor: progress;
+}
+#name{
+    background-image: url(images/user.png);
+    background-size: 30px;
+    background-position: right;
+    background-repeat: no-repeat;
+
+}
+.regester{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 19px;
+}
+.regester:hover{
+    text-decoration: underline;
+}
+/* signin form css */
+#next-form{
+    margin-top: -30px;
+}
+#new-feild{
+padding-top: -20px;
+}
+#second{
+    line-height: 10px;
+    margin-top: -10px;
+}
+#Sign{
+    margin-bottom: -10px;
+}
+#have{
+    margin-left: 45px;
+}
